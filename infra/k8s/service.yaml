@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: compassionate-sakshi-d81cc76121-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: compassionate-sakshi-d81cc76121
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
